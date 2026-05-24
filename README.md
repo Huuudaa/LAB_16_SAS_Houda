@@ -2,9 +2,11 @@
 
 Ce projet est une application Android développée entièrement en **Java** qui illustre la mise en œuvre et le cycle de vie des **Services** Android. Elle combine un **Foreground Service** pour assurer la persistance de l'exécution et un **Bound Service** pour une communication bidirectionnelle en temps réel avec l'activité.
 
+<img width="373" height="833" alt="image" src="https://github.com/user-attachments/assets/1a60d6df-8559-45dc-9d7f-9539b7a3dc6b" />
+
 ---
 
-## 🚀 Fonctionnalités
+## Fonctionnalités
 
 1. **Foreground Service (Service de Premier Plan) :**
    - Assure la continuité du chronomètre même lorsque l'application est fermée ou mise en arrière-plan.
@@ -25,7 +27,7 @@ Ce projet est une application Android développée entièrement en **Java** qui 
 
 ---
 
-## 📁 Structure du Projet
+## Structure du Projet
 
 Les fichiers principaux modifiés ou créés sont :
 
@@ -37,7 +39,7 @@ Les fichiers principaux modifiés ou créés sont :
 
 ---
 
-## 🛠️ Instructions d'Installation et d'Exécution
+## Instructions d'Installation et d'Exécution
 
 ### Prérequis
 - **Android Studio** (Koala ou plus récent recommandé).
@@ -55,7 +57,7 @@ Les fichiers principaux modifiés ou créés sont :
 
 ---
 
-## 📝 Concepts Clés Illustrés
+## Concepts Clés Illustrés
 
 ### 1. Démarrage vs Liaison
 L'application utilise une approche mixte :
